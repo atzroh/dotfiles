@@ -76,7 +76,7 @@ format = "[$duration]($style) "
 style = "overlay1"
 
 [c]
-symbol = " "
+symbol = "󰙱 "
 style = "blue"
 
 [cmake]
@@ -89,23 +89,23 @@ symbol = "󰪮 "
 style = "mauve"
 
 [golang]
-symbol = " "
-style = "sky"
+symbol = "󰟓 "
+style = "sapphire"
 
 [java]
-symbol = " "
-style = "red"
+symbol = "󰬷 "
+style = "peach"
 
 [kotlin]
-symbol = " "
-style = "mauve"
+symbol = "󱈙 "
+style = "blue"
 
 [nodejs]
 symbol = " "
 style = "green"
 
 [python]
-symbol = " "
+symbol = "󰌠 "
 style = "yellow"
 
 [rlang]
@@ -113,15 +113,15 @@ symbol = "󰟔 "
 style = "blue"
 
 [ruby]
-symbol = " "
+symbol = "󰴭 "
 style = "red"
 
 [rust]
 symbol = "󱘗 "
-style = "text"
+style = "peach"
 
 [swift]
-symbol = " "
+symbol = "󰛥 "
 style = "peach"
 
 [os]
